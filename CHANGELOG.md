@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Changed
+
+* Moved the development Ruby version to 3.2.11, as 3.2.9 is no longer available on GitHub Actions runners
+
 ## [0.7.0] - 2026-07-08
 
 ### Changed
