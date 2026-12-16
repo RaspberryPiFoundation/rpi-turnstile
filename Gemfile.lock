@@ -161,7 +161,9 @@ GEM
     matrix (0.4.2)
     method_source (1.0.0)
     mini_mime (1.1.2)
-    minitest (5.18.1)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     mutex_m (0.3.0)
     net-imap (0.3.6)
       date
@@ -190,6 +192,7 @@ GEM
     nokogiri (1.19.0-x86_64-linux-musl)
       racc (~> 1.4)
     openssl (3.3.2)
+    ostruct (0.6.3)
     parallel (1.27.0)
     parser (3.3.10.0)
       ast (~> 2.4.1)
@@ -363,6 +366,7 @@ DEPENDENCIES
   dotenv-rails
   importmap-rails
   openssl (~> 3.0)
+  ostruct
   puma (>= 6.4)
   rpi_turnstile!
   rspec

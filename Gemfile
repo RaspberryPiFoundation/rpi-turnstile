@@ -24,6 +24,8 @@ end
 group :test, :development do
   gem 'appraisal'
   gem 'dotenv-rails', require: 'dotenv/rails-now'
+  # No longer a default gem in Ruby 4.0, but appraisal still requires it
+  gem 'ostruct'
 end
 
 group :test do
